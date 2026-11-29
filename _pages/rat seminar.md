@@ -61,9 +61,7 @@ Monday November 16th: **No talk**
 
 Monday November 23rd: **No talk**  
 
-Monday November 30th: **TBA**  
-*TBD*
-TBA
+Monday November 30th: **No talk**  
 
 Monday December 7th: **Sangmin Ko**  
 *TBD*
