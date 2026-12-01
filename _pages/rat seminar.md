@@ -63,8 +63,8 @@ Monday November 23rd: **No talk**
 
 Monday November 30th: **No talk**  
 
-Monday December 7th: **Sangmin Ko**  
-*TBD*
+Monday December 7th: **Matthew Niemero**  
+*Torsors, sensitivity, and choiceology*
 TBA
 
 Monday December 14th: **TBA**  
