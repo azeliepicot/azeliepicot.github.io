@@ -65,7 +65,7 @@ Monday November 30th: **No talk**
 
 Monday December 7th: **Matthew Niemiro (Harvard)**  
 *Torsors, sensitivity, and choiceomology*
-TBA
+We will quantize choice and see what algebraic topology has to say about it.
 
 Monday December 14th: **TBA**  
 *TBD*
