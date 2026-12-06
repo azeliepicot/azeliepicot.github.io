@@ -63,8 +63,9 @@ Monday November 23rd: **No talk**
 
 Monday November 30th: **No talk**  
 
+
 Monday December 7th: **Matthew Niemiro (Harvard)**  
-*Torsors, sensitivity, and choiceomology*
+*Torsors, sensitivity, and choiceomology*  
 We will quantize choice and see what algebraic topology has to say about it.
 
 Monday December 14th: **Sangmin Ko**  
