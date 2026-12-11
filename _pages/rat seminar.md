@@ -68,8 +68,8 @@ Monday December 7th: **Matthew Niemiro (Harvard)**
 *Torsors, sensitivity, and choiceomology*  
 We will quantize choice and see what algebraic topology has to say about it.
 
-Monday December 14th: **Sangmin Ko**  
-*K-theory of chromatic towers and Waldhausen's chromatic convergence conjecture* 
+Monday December 14th: **Sangmin Ko**
+*K-theory of chromatic towers and Waldhausen's chromatic convergence conjecture*  
 Waldhausen conjectured that the algebraic K-theory of the p-local sphere is isomorphic to the limit of the K-theories of its chromatic localizations. In this talk, I will explain how Efimov's continuous K-theory of dualizable categories gives a categorical approach to this problem.
 
 
