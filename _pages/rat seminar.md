@@ -22,7 +22,7 @@ Differential cohomology theories refine ordinary cohomology by keeping track not
 
 In this talk I will discuss a real analogue of this story for differential KO-theory. Starting from a real vector bundle with orthogonal connection, we construct a collection of (R mod Z)-valued eta invariants, together with (Z2)-valued index invariants, which completely classify the bundle and connection up to "chern-simons" equivalence thus determining its differential KO-class. We call this collection the differential KO-character.
 
-Monday September 21st: **Alex Scheffelin**  
+Monday September 21st: **[Alex Scheffelin](https://azeliepicot.github.io/images/Alex.jpg)**  
 *The Second Vanishing Theorem in Ramified Mixed Characteristic*  
 Abstract: To a triple of a ring $R$, an $R$-module $M$, and an ideal $I$ we can associate the local cohomology modules $H^n_I(M)$. One classical problem dating back to a question of Grothendieck is to identify when these vanish for all $n > i$ and all modules $M$, the smallest such $i$ we denote the cohomological dimension of $R$ with respect to $I$. Grothendieck showed that this is bounded by $d = \dim R$, while a very simple condition on $\widehat{R}$ and $I\widehat{R}$ controls the vanishing at $d$. A more subtle topological condition controls the vanishing at $d-1$ for regular local rings as posed by Hartshorne in the late 60s, and was proven in equicharacteristic in the early 70s. After 50 years it was shown to be true in unramified mixed characteristic, and the main result of this talk is the ramified mixed characteristic case.
 
@@ -40,7 +40,7 @@ Monday October 12th: **Azélie Picot**
 *From Geometry to Homotopy Theory*  
 A celebrated theorem of Thom states that classifying manifolds up to cobordism instead of diffeomorphism is fairly understandable. In this talk, I will describe the case for homotopy-theoretic analogues of manifolds, aka Poincaré duality spaces. 
 
-Monday October 19th: **Keita Allen (MIT)**  
+Monday October 19th: **[Keita Allen (MIT)](https://azeliepicot.github.io/images/Keita.jpg)**  
 *Evenness and equivariant motivic homotopy theory*  
 Work of Pstrągowski and Gheorghe-Isaksen-Krause-Ricka provide a description of (cellular, p-complete) motivic homotopy theory over \(\mathbb{C}\) which does not reference algebraic geometry, in terms of what have come to be known as synthetic spectra. This category can be thought as a categorification of the Adams-Novikov spectral sequence, which work of Hahn-Raksit-Wilson and Pstrągowski show is intimately connected to the notion of evenness of (ring) spectra. 
 I will discuss joint work with Lucas Piessevaux which shows that many aspects of this story can be generalized in the presence of the action of a finite abelian group, hopefully highlighting phenomena which are not as visible in the non-equivariant setting.
@@ -64,11 +64,11 @@ Monday November 23rd: **No talk**
 Monday November 30th: **No talk**  
 
 
-Monday December 7th: **Matthew Niemiro (Harvard)**  
+Monday December 7th: **[Matthew Niemiro (Harvard)](https://azeliepicot.github.io/images/Matt.jpg)**  
 *Torsors, sensitivity, and choiceomology*  
 We will quantize choice and see what algebraic topology has to say about it.
 
-Monday December 7th: **Sangmin Ko**  
+Monday December 7th: **[Sangmin Ko](https://azeliepicot.github.io/images/Sangmin2.jpg)**  
 *K-theory of chromatic towers and Waldhausen's chromatic convergence conjecture*  
 Waldhausen conjectured that the algebraic K-theory of the p-local sphere is isomorphic to the limit of the K-theories of its chromatic localizations. In this talk, I will explain how Efimov's continuous K-theory of dualizable categories gives a categorical approach to this problem.
 
