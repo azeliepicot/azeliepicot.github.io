@@ -45,7 +45,7 @@ Monday October 19th: **[Keita Allen (MIT)](https://azeliepicot.github.io/images/
 Work of Pstrągowski and Gheorghe-Isaksen-Krause-Ricka provide a description of (cellular, p-complete) motivic homotopy theory over \(\mathbb{C}\) which does not reference algebraic geometry, in terms of what have come to be known as synthetic spectra. This category can be thought as a categorification of the Adams-Novikov spectral sequence, which work of Hahn-Raksit-Wilson and Pstrągowski show is intimately connected to the notion of evenness of (ring) spectra. 
 I will discuss joint work with Lucas Piessevaux which shows that many aspects of this story can be generalized in the presence of the action of a finite abelian group, hopefully highlighting phenomena which are not as visible in the non-equivariant setting.
 
-Monday October 26th: **Sangmin Ko**  
+Monday October 26th: **[Sangmin Ko](https://azeliepicot.github.io/images/Sangmin1.jpg)**  
 *Efimov K-theory and the chromatic tower*  
 Algebraic K-theory plays a central role in algebra, geometry and topology. Classically, it is only useful for small categories. For large categories it breaks down: by the Eilenberg swindle, any category with infinite direct sums has trivial K-theory. Recently, Efimov introduced continuous K-theory (also known as Efimov K-theory), which gives meaningful answers for a large class of big categories, namely dualizable categories.
 
@@ -53,7 +53,7 @@ In this talk, I will discuss the ideas behind his construction through examples,
 
 Monday November 2nd: **No talk (University Holiday)**
 
-Monday November 9th: **Carlos Andrés Alvarado Álvarez**  
+Monday November 9th: **[Carlos Andrés Alvarado Álvarez](https://azeliepicot.github.io/images/Carlos.jpg)**  
 *p-adic Adams Operations on Algebraic K-theory*
 We talk about some progress on constructing p-adic Adams operations on Algebraic K-theory.
 
