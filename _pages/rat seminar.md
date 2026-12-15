@@ -26,7 +26,7 @@ Monday September 21st: **[Alex Scheffelin](https://azeliepicot.github.io/images/
 *The Second Vanishing Theorem in Ramified Mixed Characteristic*  
 Abstract: To a triple of a ring $R$, an $R$-module $M$, and an ideal $I$ we can associate the local cohomology modules $H^n_I(M)$. One classical problem dating back to a question of Grothendieck is to identify when these vanish for all $n > i$ and all modules $M$, the smallest such $i$ we denote the cohomological dimension of $R$ with respect to $I$. Grothendieck showed that this is bounded by $d = \dim R$, while a very simple condition on $\widehat{R}$ and $I\widehat{R}$ controls the vanishing at $d$. A more subtle topological condition controls the vanishing at $d-1$ for regular local rings as posed by Hartshorne in the late 60s, and was proven in equicharacteristic in the early 70s. After 50 years it was shown to be true in unramified mixed characteristic, and the main result of this talk is the ramified mixed characteristic case.
 
-Monday September 28th: **Serena An**  
+Monday September 28th: **[Serena An](https://azeliepicot.github.io/images/Serena.jpg)**  
 *Faithful specializations of the Burau representation*  
 Abstract: This talk is about an expository paper which appeared in the Columbia Journal of Undergraduate Mathematics Vol. 3 No. 2 (2026). 
 
